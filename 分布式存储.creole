@@ -1,0 +1,10 @@
+== 文件存储
+* [[NAS]]
+* [[集群文件系统]]
+* google的GFS
+** 开源的HDFS
+* Facebook的Haystack
+== [[对象存储]]
+
+== 块存储
+* [[SAN]]
